@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For U 💖</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#ff8fb1,#ffd6e7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial,sans-serif;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,.2);
+    width:300px;
+}
+button{
+    background:#ff4d88;
+    color:white;
+    border:pink;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover{
+    background:#ff2d6f;
+}
+#pesan{
+    margin-top:15px;
+    font-weight:bold;
+    color:#ff2d6f;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Hai Cantik 🌷</h2>
+    <p>Pencet tombol di bawah yaa 😳</p>
+
+    <button onclick="gombal()">Klik Aku 💖</button>
+
+    <p id="pesan"></p>
+</div>
+
+<script>
+function gombal(){
+    const kata = [
+        "Kamu tuh kayak WiFi, makin deket makin nyambung ke hati. ❤️",
+        "Loading cinta... ████████ 100% 💕",
+        "Error 404: Orang secantik kamu nggak ditemukan lagi. 😳",
+        "Warning! Senyum kamu bikin jantung aku restart. 💖"
+    ];
+
+    document.getElementById("pesan").innerHTML =
+        kata[Math.floor(Math.random()*kata.length)];
+}
+</script>
+
+</body>
+</html>
